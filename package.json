@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"云上道观多人版 · 在场同步 WebSocket 服务器","engines":{"node":">=18"},"main":"server.js","name":"yunshang-server","scripts":{"start":"node server.js","test":"node test.js"},"type":"commonjs","version":"1.0.0"}
